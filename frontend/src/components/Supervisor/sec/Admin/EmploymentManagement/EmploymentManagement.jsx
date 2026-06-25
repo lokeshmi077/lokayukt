@@ -20,6 +20,7 @@ import Pagination from '../../../../Pagination';
 // import "react-toastify/dist/ReactToastify.css";
 import { toast, Toaster } from "react-hot-toast";
 import { FaEye } from "react-icons/fa";
+import Cookies from "js-cookie";
 
 
 import * as XLSX from "xlsx-js-style";
